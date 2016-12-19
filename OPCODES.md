@@ -1,3 +1,7 @@
+# Things to note:
+
++ Unless otherwise stated, [number] can be replaced with [register], however, [register] can __*never*__ be replaced with [number].
+
 # Labels and Jumping:
 
 + : [label] : Creates a new label.
@@ -19,4 +23,3 @@
 # Miscellaneous:
 
 + SET [register] [number] : Sets the value of a register to a number.
-+ SET [register] [register] : Sets the value of a register to the value of another register.
