@@ -17,7 +17,7 @@
 + ADD [number] : Adds [number] to the ACC register.
 + SUB [number] : Subtracts [number] from the ACC register.
 + MUL [number] : Multiplies the ACC register by [number].
-+ DIV [number] : Divides the ACC register by [number] (Always rounds down).
++ DIV [number] : Divides the ACC register by [number] \(Note: Always rounds down).
 + MOD [number] : Sets the value of the ACC register to the result of the operation: ACC%[number]. 
 
 # REGISTERS:
