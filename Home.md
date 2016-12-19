@@ -1,7 +1,5 @@
 # OPCODES:
 
-+ SET [register] [number] : Sets the value of a register to a number.
-
 ## Labels and Jumping:
 
 + : [label] : Creates a new label.
@@ -18,7 +16,11 @@
 + SUB [number] : Subtracts [number] from the ACC register.
 + MUL [number] : Multiplies the ACC register by [number].
 + DIV [number] : Divides the ACC register by [number] \(Note: Always rounds down).
-+ MOD [number] : Sets the value of the ACC register to the result of the operation: ACC%[number]. 
++ MOD [number] : Sets the value of the ACC register to the result of the operation: ACC%[number].
+
+## Miscellaneous:
+
++ SET [register] [number] : Sets the value of a register to a number.  
 
 # REGISTERS:
 
