@@ -6,5 +6,5 @@
 
 # ACC
 
-+ The register that all numeric operations affect.
++ The target of all numeric operations.
 + Defaults to 0.
