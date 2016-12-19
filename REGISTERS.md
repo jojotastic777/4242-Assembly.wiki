@@ -6,7 +6,7 @@
 
 # 'Special' Registers
 
-## ACC : 
+## ACC
 
 + The register that all numeric operations affect.
 + Defaults to 0.
