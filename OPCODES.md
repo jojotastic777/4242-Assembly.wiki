@@ -18,4 +18,5 @@
 
 # Miscellaneous:
 
-+ SET [register] [number] : Sets the value of a register to a number.  
++ SET [register] [number] : Sets the value of a register to a number.
++ SET [register] [register] : Sets the value of a register to the value of another register.
