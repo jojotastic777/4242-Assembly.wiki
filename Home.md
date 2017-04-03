@@ -5,10 +5,10 @@
 + : [label] : Creates a new label.
 
 + JMP [label] : Jumps to [label].
-+ JLT [number] [label]: If [number] < ACC then JMP [label].
-+ JGT [number] [label]: If [number] > ACC then JMP [label].
-+ JEQ [number] [label]: If [number] = ACC then JMP [label].
-+ JNE [number] [label]: If [number] != ACC then JMP [label].
++ JLT [number] [label]: If ACC < [number] then JMP [label].
++ JGT [number] [label]: If ACC > [number] then JMP [label].
++ JEQ [number] [label]: If ACC = [number] then JMP [label].
++ JNE [number] [label]: If ACC != [number] then JMP [label].
 
 ## Math:
 
